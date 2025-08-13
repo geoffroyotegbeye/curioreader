@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Sitemap: https://curioreader.com/sitemap.xml
+
+# Permettre à tous les robots d'indexer le site
+User-agent: *
+Disallow:
+
+# Permettre à Google de tout indexer
+User-agent: Googlebot
+Allow: /
+
+# Permettre à Bing de tout indexer
+User-agent: Bingbot
+Allow: /
